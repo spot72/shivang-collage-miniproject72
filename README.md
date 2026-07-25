@@ -19,5 +19,5 @@ A professional‑grade encryption/decryption utility with both **interactive men
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/encryption-tool.git
+git clone https://github.com/shivang/encryption-tool.git
 cd encryption-tool
